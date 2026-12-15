@@ -4,6 +4,12 @@
 
 A clinic application that connects patient registration, queue management, and clinical records.
 
+[View the original Smiles Dental Hub repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
+
+## My role as systems analyst
+
+I joined client discussions about patient registration, record keeping, and staff access. I helped translate those requirements into user workflows and contributed to the process and entity–relationship diagrams.
+
 ## A visit through the system
 
 | Stage | What the system supports |
