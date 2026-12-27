@@ -4,6 +4,10 @@
 
 Our Software Engineering II team designed a clinic system that connects patient registration, queue management, and clinical records.
 
+## Login Preview
+
+![Smiles Dental Hub login screen](screenshots/login.png)
+
 ## My Role & Contributions
 
 **Kerr Lawrence T. Atabelo · Systems Analyst**
