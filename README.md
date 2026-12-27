@@ -1,14 +1,22 @@
-# Dental Patient Record System
+# Smiles Dental Hub
 
-**Software Engineering II** · Team project
+**Academic Group Project** · September 2025–May 2026
 
-A clinic application that connects patient registration, queue management, and clinical records.
+Our Software Engineering II team designed a clinic system that connects patient registration, queue management, and clinical records.
 
-[View the original Smiles Dental Hub repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
+## My Role & Contributions
 
-## My role as systems analyst
+**Kerr Lawrence T. Atabelo · Systems Analyst**
 
-I joined client discussions about patient registration, record keeping, and staff access. I helped translate those requirements into user workflows and contributed to the process and entity–relationship diagrams.
+I joined client discussions and mapped how staff register patients and retrieve records. I helped clarify staff access requirements and contributed to process and entity–relationship diagrams.
+
+[Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
+
+## Patient registration form
+
+![Patient registration form](screenshots/dental.jpg)
+
+The team’s registration form shows the workflow I helped document, from patient information to review and authorization. This local preview uses an empty form.
 
 ## A visit through the system
 
