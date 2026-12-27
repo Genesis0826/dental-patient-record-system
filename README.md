@@ -12,12 +12,6 @@ I joined client discussions and mapped how staff register patients and retrieve 
 
 [Original team repository](https://github.com/smilesdentalhubclinic-png/DentalPatientRecord)
 
-## Patient registration form
-
-![Patient registration form](screenshots/dental.jpg)
-
-The team’s registration form shows the workflow I helped document, from patient information to review and authorization. This local preview uses an empty form.
-
 ## A visit through the system
 
 | Stage | What the system supports |
